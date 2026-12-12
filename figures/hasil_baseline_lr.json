@@ -1,0 +1,106 @@
+{
+ "A": {
+  "best_C": 1,
+  "cv_f1_range": [
+   0.31341100101435604,
+   0.32611019019847387
+  ],
+  "test": {
+   "accuracy": 0.3516666666666667,
+   "precision_macro": 0.34841904413722763,
+   "recall_macro": 0.3514683100963158,
+   "f1_macro": 0.3476699796724656
+  },
+  "n_benar": 211,
+  "acc_wilson_ci95": [
+   0.3145138540633484,
+   0.39070678390404945
+  ],
+  "binom_p_vs_third": 0.34101265098634737,
+  "mcnemar_RF_vs_LR": {
+   "b_RFbenar_LRsalah": 77,
+   "c_RFsalah_LRbenar": 98,
+   "p": 0.1303347548329508
+  },
+  "confusion_matrix": [
+   [
+    65,
+    57,
+    74
+   ],
+   [
+    67,
+    54,
+    81
+   ],
+   [
+    52,
+    58,
+    92
+   ]
+  ],
+  "tebakan_per_kelas": {
+   "Declining": 184,
+   "Stable": 169,
+   "Growing": 247
+  }
+ },
+ "B": {
+  "best_C": 0.1,
+  "cv_f1_range": [
+   0.31165707394186815,
+   0.3255841311360391
+  ],
+  "test": {
+   "accuracy": 0.34,
+   "precision_macro": 0.3365351853939062,
+   "recall_macro": 0.33951303293594665,
+   "f1_macro": 0.3361048635226802
+  },
+  "n_benar": 204,
+  "acc_wilson_ci95": [
+   0.30322102346798213,
+   0.37881472085640217
+  ],
+  "binom_p_vs_third": 0.7291605698137029,
+  "mcnemar_RF_vs_LR": {
+   "b_RFbenar_LRsalah": 114,
+   "c_RFsalah_LRbenar": 103,
+   "p": 0.4973267459413169
+  },
+  "confusion_matrix": [
+   [
+    57,
+    63,
+    76
+   ],
+   [
+    66,
+    57,
+    79
+   ],
+   [
+    54,
+    58,
+    90
+   ]
+  ],
+  "tebakan_per_kelas": {
+   "Declining": 177,
+   "Stable": 178,
+   "Growing": 245
+  }
+ },
+ "lingkungan": {
+  "scikit-learn": "1.9.1",
+  "random_state": 42,
+  "grid_C": [
+   0.001,
+   0.01,
+   0.1,
+   1,
+   10
+  ],
+  "cv": "StratifiedKFold 5, shuffle, random_state 42"
+ }
+}

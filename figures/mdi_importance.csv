@@ -1,0 +1,129 @@
+skenario,model,fitur,mdi
+A,tuned,average_salary_usd,0.14608623182656358
+A,tuned,job_title,0.12527157899956015
+A,tuned,work_hours_per_week,0.10074000613350038
+A,tuned,country,0.08882671091757213
+A,tuned,industry,0.08478553576215632
+A,tuned,years_experience,0.07992689009791265
+A,tuned,education_level,0.03262880188974777
+A,tuned,ai_tool_usage,0.026121352817495343
+A,tuned,company_size,0.024795160077738524
+A,tuned,remote_work_possibility,0.023536691856583598
+A,tuned,automation_level,0.021404894733937956
+A,tuned,skill_Deep Learning,0.016090855971302075
+A,tuned,skill_TensorFlow,0.01506986931068784
+A,tuned,skill_AWS,0.014582824473417738
+A,tuned,skill_Prompt Engineering,0.014438753659283364
+A,tuned,upskilling_needed,0.014292958997439353
+A,tuned,skill_Azure,0.013259743712718227
+A,tuned,skill_Docker,0.013248542588255505
+A,tuned,skill_Leadership,0.013112565159905035
+A,tuned,skill_Kubernetes,0.01306332467299669
+A,tuned,skill_Communication,0.012977358057157497
+A,tuned,skill_Excel,0.012813141237568854
+A,tuned,skill_Cybersecurity,0.012216133099219146
+A,tuned,skill_PyTorch,0.012171100449733447
+A,tuned,skill_Cloud Computing,0.012026354790534368
+A,tuned,skill_Machine Learning,0.011547471132156715
+A,tuned,skill_SQL,0.011531781934761069
+A,tuned,skill_Project Management,0.011434435797314164
+A,tuned,skill_Data Visualization,0.011127056629988346
+A,tuned,skill_Python,0.010871873212791929
+B,tuned,job_title,0.10372145619591665
+B,tuned,average_salary_usd,0.0930146447431142
+B,tuned,future_demand_score,0.07833576573396538
+B,tuned,ai_replacement_risk,0.07824516700362247
+B,tuned,job_growth_2030,0.07263089930225358
+B,tuned,country,0.07219862252648747
+B,tuned,industry,0.07185365345585673
+B,tuned,work_hours_per_week,0.06787624980081924
+B,tuned,years_experience,0.06272104147166058
+B,tuned,education_level,0.025057415268016914
+B,tuned,remote_work_possibility,0.02020838156369659
+B,tuned,automation_level,0.019855825683406183
+B,tuned,company_size,0.01962305540538353
+B,tuned,ai_tool_usage,0.019551440448500695
+B,tuned,upskilling_needed,0.01110197855255274
+B,tuned,skill_Kubernetes,0.01077900801705885
+B,tuned,skill_Prompt Engineering,0.010702535684040296
+B,tuned,skill_TensorFlow,0.01056540060432511
+B,tuned,skill_Communication,0.010523087336901717
+B,tuned,skill_PyTorch,0.010376010932937746
+B,tuned,skill_Machine Learning,0.010368779507179978
+B,tuned,skill_Cloud Computing,0.010345588619878178
+B,tuned,skill_Docker,0.010244644131323874
+B,tuned,skill_Deep Learning,0.010218524907391783
+B,tuned,skill_Python,0.010207522612547048
+B,tuned,skill_SQL,0.010138265474589106
+B,tuned,skill_Azure,0.010106576302711104
+B,tuned,skill_AWS,0.010102188982698842
+B,tuned,skill_Leadership,0.010046502825892045
+B,tuned,skill_Project Management,0.009954991997604877
+B,tuned,skill_Cybersecurity,0.009922484099417692
+B,tuned,skill_Excel,0.009755823995629857
+B,tuned,skill_Data Visualization,0.009646466812619115
+A,dengan_probe_acak,probe_acak,0.126398771397435
+A,dengan_probe_acak,average_salary_usd,0.12473504675058732
+A,dengan_probe_acak,job_title,0.10866876362623154
+A,dengan_probe_acak,work_hours_per_week,0.08190925592891196
+A,dengan_probe_acak,industry,0.07631068418727484
+A,dengan_probe_acak,country,0.07596415449441883
+A,dengan_probe_acak,years_experience,0.07461872288836005
+A,dengan_probe_acak,education_level,0.028379725476010288
+A,dengan_probe_acak,company_size,0.021569493548950176
+A,dengan_probe_acak,ai_tool_usage,0.02067326751977941
+A,dengan_probe_acak,remote_work_possibility,0.020205519817945338
+A,dengan_probe_acak,automation_level,0.018846392655250406
+A,dengan_probe_acak,skill_Deep Learning,0.014478075122798913
+A,dengan_probe_acak,skill_TensorFlow,0.013988681548500527
+A,dengan_probe_acak,skill_Cloud Computing,0.012545757170924333
+A,dengan_probe_acak,skill_Docker,0.012408582347214491
+A,dengan_probe_acak,upskilling_needed,0.012348422624781114
+A,dengan_probe_acak,skill_AWS,0.012324202302030898
+A,dengan_probe_acak,skill_Kubernetes,0.012209099743587932
+A,dengan_probe_acak,skill_Excel,0.012171432926760027
+A,dengan_probe_acak,skill_Prompt Engineering,0.011919144991573058
+A,dengan_probe_acak,skill_SQL,0.011890520229483177
+A,dengan_probe_acak,skill_Leadership,0.011604783853419962
+A,dengan_probe_acak,skill_Azure,0.01130099615161484
+A,dengan_probe_acak,skill_Machine Learning,0.011040940508993917
+A,dengan_probe_acak,skill_Cybersecurity,0.011011655765347808
+A,dengan_probe_acak,skill_Communication,0.010803115980910504
+A,dengan_probe_acak,skill_Python,0.010400337077149291
+A,dengan_probe_acak,skill_PyTorch,0.009974184322660415
+A,dengan_probe_acak,skill_Data Visualization,0.009918072141891974
+A,dengan_probe_acak,skill_Project Management,0.00938219689920149
+B,dengan_probe_acak,job_title,0.09539583951714012
+B,dengan_probe_acak,average_salary_usd,0.08387761688998041
+B,dengan_probe_acak,probe_acak,0.0827453341555734
+B,dengan_probe_acak,future_demand_score,0.07104207737652539
+B,dengan_probe_acak,ai_replacement_risk,0.06962244123104022
+B,dengan_probe_acak,job_growth_2030,0.06833382757687782
+B,dengan_probe_acak,country,0.06722180689791596
+B,dengan_probe_acak,industry,0.06618994012865032
+B,dengan_probe_acak,work_hours_per_week,0.06208320970467353
+B,dengan_probe_acak,years_experience,0.05789928809166147
+B,dengan_probe_acak,education_level,0.023278722599015155
+B,dengan_probe_acak,automation_level,0.01879115664140535
+B,dengan_probe_acak,company_size,0.01813822633795576
+B,dengan_probe_acak,ai_tool_usage,0.018095842852937832
+B,dengan_probe_acak,remote_work_possibility,0.018027177928748236
+B,dengan_probe_acak,upskilling_needed,0.010967705774858427
+B,dengan_probe_acak,skill_Communication,0.010118188263941168
+B,dengan_probe_acak,skill_Cloud Computing,0.010024947157628103
+B,dengan_probe_acak,skill_TensorFlow,0.009762167653836756
+B,dengan_probe_acak,skill_Kubernetes,0.00963798896536727
+B,dengan_probe_acak,skill_AWS,0.009566631421980274
+B,dengan_probe_acak,skill_Deep Learning,0.009508007111530508
+B,dengan_probe_acak,skill_Prompt Engineering,0.009463848475778977
+B,dengan_probe_acak,skill_SQL,0.009378186989289399
+B,dengan_probe_acak,skill_Azure,0.00928519699919019
+B,dengan_probe_acak,skill_Excel,0.00926529784168219
+B,dengan_probe_acak,skill_Docker,0.009221246874003589
+B,dengan_probe_acak,skill_Cybersecurity,0.00915530409506741
+B,dengan_probe_acak,skill_Leadership,0.009155024440643702
+B,dengan_probe_acak,skill_Machine Learning,0.009147413144563288
+B,dengan_probe_acak,skill_PyTorch,0.008978086967537484
+B,dengan_probe_acak,skill_Python,0.008965069974387934
+B,dengan_probe_acak,skill_Data Visualization,0.00895401107166359
+B,dengan_probe_acak,skill_Project Management,0.008703168846948803

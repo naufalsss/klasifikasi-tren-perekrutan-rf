@@ -1,0 +1,43 @@
+{
+ "best_params": {
+  "rf__max_depth": 8,
+  "rf__max_features": 0.5,
+  "rf__min_samples_leaf": 1
+ },
+ "cv_f1_macro_best": 0.3400558383729567,
+ "test": {
+  "accuracy": 0.31666666666666665,
+  "precision_macro": 0.3110227871440731,
+  "recall_macro": 0.316006600660066,
+  "f1_macro": 0.31084117466953076
+ },
+ "dummy_test": {
+  "accuracy": 0.33666666666666667,
+  "precision_macro": 0.11222222222222222,
+  "recall_macro": 0.3333333333333333,
+  "f1_macro": 0.16791354945968415
+ },
+ "confusion_matrix": [
+  [
+   49,
+   69,
+   78
+  ],
+  [
+   65,
+   51,
+   86
+  ],
+  [
+   51,
+   61,
+   90
+  ]
+ ],
+ "n_test": 600,
+ "acc_wilson_ci95": [
+  0.2807120720494366,
+  0.35495388498892033
+ ],
+ "binom_p_vs_third": 0.41067919413577836
+}

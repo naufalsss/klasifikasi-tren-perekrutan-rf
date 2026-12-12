@@ -1,0 +1,33 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.7.0
+rootdir: C:\Users\moham\Documents\KULIAH\Metodologi Penelitian\Proyek1 V2 CRUD\repo\klasifikasi-tren-perekrutan-rf
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1, platformdirs-4.13.5, cov-7.1.0
+collected 282 items
+
+tests\test_infrastruktur_uji.py .................                        [  6%]
+tests\test_latih_ulang.py .............................................. [ 22%]
+...                                                                      [ 23%]
+tests\test_referensi.py .....                                            [ 25%]
+tests\test_repo.py ....................................................  [ 43%]
+tests\test_ui.py ......................................                  [ 57%]
+tests\test_ui_latih.py ..........................                        [ 66%]
+tests\test_validasi.py ................................................. [ 83%]
+..............................................                           [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.11.9-final-0 _______________
+
+Name                       Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------
+observasi\__init__.py          0      0      0      0   100%
+observasi\latih_ulang.py     253      0     78      0   100%
+observasi\referensi.py        13      0      4      0   100%
+observasi\repo.py            103      0     28      0   100%
+observasi\ui.py              194      0     52      0   100%
+observasi\ui_latih.py        152      0     40      0   100%
+observasi\validasi.py        144      0     78      0   100%
+----------------------------------------------------------------------
+TOTAL                        859      0    280      0   100%
+======================= 282 passed in 345.64s (0:05:45) =======================

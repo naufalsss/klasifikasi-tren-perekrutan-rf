@@ -1,0 +1,14 @@
+{
+ "params": {
+  "max_depth": 8,
+  "min_samples_leaf": 5,
+  "max_features": 0.5
+ },
+ "folds": 20,
+ "A_accuracy_mean": 0.33766666666666667,
+ "B_accuracy_mean": 0.33558333333333323,
+ "A_f1_mean": 0.3356187707819596,
+ "B_f1_mean": 0.3324603408710939,
+ "diff_acc_p": 0.8271822746739493,
+ "diff_f1_p": 0.7340247393606335
+}

@@ -1,0 +1,9 @@
+Folder ini diisi oleh penulis sebelum diunggah, dari laptop eksperimen:
+
+1. Jalankan di folder utama repositori:
+     python -m pytest --cov --cov-report=term-missing > bukti_uji/hasil_pytest_coverage_final.txt
+   Hasil yang dilaporkan di artikel: 282 kasus uji lulus, code coverage 100%
+   (859 pernyataan, 280 cabang).
+2. Periksa berkas itu dan hapus jalur pribadi (misalnya C:\Users\<nama>) bila ada.
+
+Log lama (168 dan 207 kasus uji) sengaja tidak disertakan karena bukan versi akhir.

@@ -1,0 +1,37 @@
+{
+ "best_params": {
+  "rf__max_depth": null,
+  "rf__max_features": 0.5,
+  "rf__min_samples_leaf": 1
+ },
+ "cv_f1_macro_best": 0.3470026395958237,
+ "test": {
+  "accuracy": 0.35833333333333334,
+  "precision_macro": 0.35686732810719685,
+  "recall_macro": 0.3579174243955008,
+  "f1_macro": 0.3569026644652437
+ },
+ "confusion_matrix": [
+  [
+   62,
+   65,
+   69
+  ],
+  [
+   66,
+   68,
+   68
+  ],
+  [
+   53,
+   64,
+   85
+  ]
+ ],
+ "n_test": 600,
+ "acc_wilson_ci95": [
+  0.3209780495902077,
+  0.39749109903034086
+ ],
+ "binom_p_vs_third": 0.1941534111826279
+}

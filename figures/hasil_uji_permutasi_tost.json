@@ -1,0 +1,158 @@
+{
+ "catatan": "Dijalankan oleh pengguna; angka resmi artikel berasal dari berkas ini.",
+ "n_perm": 200,
+ "seed_permutasi": 20261118,
+ "random_state": 42,
+ "delta_utama": 0.05,
+ "alfa": 0.05,
+ "n_uji": 600,
+ "versi": {
+  "sklearn": "1.9.1",
+  "pandas": "3.1.0",
+  "numpy": "2.4.6"
+ },
+ "permutasi": {
+  "A": {
+   "akurasi_obs": 0.31666666666666665,
+   "f1_makro_obs": 0.31084117466953076,
+   "reproduksi_cocok": true,
+   "n_perm": 200,
+   "p_akurasi": 0.8208955223880597,
+   "p_f1_makro": 0.8656716417910447,
+   "null_akurasi_mean": 0.3346166666666667,
+   "null_akurasi_sd": 0.0195187135506194,
+   "null_akurasi_q025": 0.2966666666666667,
+   "null_akurasi_q975": 0.373375,
+   "null_akurasi_maks": 0.3883333333333333,
+   "params": {
+    "max_depth": 8,
+    "max_features": 0.5,
+    "min_samples_leaf": 1
+   }
+  },
+  "B": {
+   "akurasi_obs": 0.35833333333333334,
+   "f1_makro_obs": 0.3569026644652437,
+   "reproduksi_cocok": true,
+   "n_perm": 200,
+   "p_akurasi": 0.07462686567164178,
+   "p_f1_makro": 0.06467661691542288,
+   "null_akurasi_mean": 0.33392499999999997,
+   "null_akurasi_sd": 0.016777601906703177,
+   "null_akurasi_q025": 0.30162500000000003,
+   "null_akurasi_q975": 0.36675,
+   "null_akurasi_maks": 0.37666666666666665,
+   "params": {
+    "max_depth": null,
+    "max_features": 0.5,
+    "min_samples_leaf": 1
+   }
+  }
+ },
+ "tost": {
+  "A": [
+   {
+    "delta": 0.03,
+    "batas": [
+     0.30333333333333334,
+     0.3633333333333333
+    ],
+    "p_bawah": 0.2516665809366566,
+    "p_atas": 0.009300040118728523,
+    "p_tost": 0.2516665809366566,
+    "ekuivalen": false,
+    "ci90_wilson": [
+     0.28631199077971603,
+     0.3486673081675217
+    ]
+   },
+   {
+    "delta": 0.05,
+    "batas": [
+     0.2833333333333333,
+     0.3833333333333333
+    ],
+    "p_bawah": 0.039736316815317155,
+    "p_atas": 0.00039635737395078913,
+    "p_tost": 0.039736316815317155,
+    "ekuivalen": true,
+    "ci90_wilson": [
+     0.28631199077971603,
+     0.3486673081675217
+    ]
+   },
+   {
+    "delta": 0.07,
+    "batas": [
+     0.2633333333333333,
+     0.4033333333333333
+    ],
+    "p_bawah": 0.0020499064279106815,
+    "p_atas": 6.960298697783891e-06,
+    "p_tost": 0.0020499064279106815,
+    "ekuivalen": true,
+    "ci90_wilson": [
+     0.28631199077971603,
+     0.3486673081675217
+    ]
+   }
+  ],
+  "B": [
+   {
+    "delta": 0.03,
+    "batas": [
+     0.30333333333333334,
+     0.3633333333333333
+    ],
+    "p_bawah": 0.002199230203152683,
+    "p_atas": 0.41742786103494806,
+    "p_tost": 0.41742786103494806,
+    "ekuivalen": false,
+    "ci90_wilson": [
+     0.3268357714383619,
+     0.3911027777481399
+    ]
+   },
+   {
+    "delta": 0.05,
+    "batas": [
+     0.2833333333333333,
+     0.3833333333333333
+    ],
+    "p_bawah": 3.982761744847536e-05,
+    "p_atas": 0.11138012846951098,
+    "p_tost": 0.11138012846951098,
+    "ekuivalen": false,
+    "ci90_wilson": [
+     0.3268357714383619,
+     0.3911027777481399
+    ]
+   },
+   {
+    "delta": 0.07,
+    "batas": [
+     0.2633333333333333,
+     0.4033333333333333
+    ],
+    "p_bawah": 1.9251666133765827e-07,
+    "p_atas": 0.013308166243025145,
+    "p_tost": 0.013308166243025145,
+    "ekuivalen": true,
+    "ci90_wilson": [
+     0.3268357714383619,
+     0.3911027777481399
+    ]
+   }
+  ]
+ },
+ "daya": {
+  "n": 600,
+  "alfa": 0.05,
+  "daya_target": 0.8,
+  "akurasi_kritis_atas": 0.37333333333333335,
+  "k_kritis_atas": 224,
+  "akurasi_terkecil_terdeteksi": 0.38933333333333336,
+  "selisih_terkecil_dari_1_per_3": 0.05600000000000005
+ },
+ "gambar": "figures\\uji_permutasi_label.png"
+}
