@@ -1,0 +1,35 @@
+LAPORAN VALIDASI IMPOR CSV -> MYSQL
+========================================
+Waktu: 2026-11-03 05:18:54
+Versi server: 8.4.3
+Database: ai_jobs_hiring_trend
+File CSV: AI_Impact_on_Jobs_2030.csv
+Baris CSV: 3000
+
+[PASS] Jumlah baris employees = jumlah baris CSV  (DB=3000, CSV=3000)
+[PASS] employee_id unik semua  (unik di DB=3000)
+[PASS] Jumlah pasangan employee-skill sama dengan CSV  (DB=13521, CSV=13521)
+[PASS] Lookup job_titles berisi tepat nilai unik CSV  (DB=20 nilai, CSV=20 nilai)
+[PASS] Lookup industries berisi tepat nilai unik CSV  (DB=10 nilai, CSV=10 nilai)
+[PASS] Lookup countries berisi tepat nilai unik CSV  (DB=10 nilai, CSV=10 nilai)
+[PASS] Lookup education_levels berisi tepat nilai unik CSV  (DB=4 nilai, CSV=4 nilai)
+[PASS] Lookup company_sizes berisi tepat nilai unik CSV  (DB=3 nilai, CSV=3 nilai)
+[PASS] Lookup hiring_trends berisi tepat nilai unik CSV  (DB=3 nilai, CSV=3 nilai)
+[PASS] Lookup skills berisi tepat skill unik CSV  (DB=18 skill, CSV=18 skill)
+[PASS] Distribusi kelas Hiring_Trend_2026 identik dengan CSV  (DB={'Declining': 980, 'Growing': 1010, 'Stable': 1010})
+[PASS] Tidak ada NULL di 19 kolom employees  (total NULL=0)
+[PASS] Tidak ada sel kosong di CSV  (sel kosong=0)
+[PASS] Setiap employee punya minimal satu skill  (tanpa skill=0)
+[PASS] Himpunan skill tiap employee identik dengan CSV  (berbeda=0)
+[PASS] JOIN 6 lookup menghasilkan semua baris (tidak ada FK yatim)  (baris hasil JOIN=3000)
+[PASS] Himpunan Employee_ID di DB sama dengan CSV  (hilang di DB=0, lebih di DB=0)
+[PASS] Isi 3000 baris x 18 kolom non-skill identik dengan CSV  (0 sel berbeda)
+
+Distribusi kelas target (DB vs CSV):
+  Declining  DB=  980  CSV=  980  (32.7%)
+  Growing    DB= 1010  CSV= 1010  (33.7%)
+  Stable     DB= 1010  CSV= 1010  (33.7%)
+  Akurasi tebakan kelas mayoritas (acuan baseline): 33.67%
+Skill per employee di DB: min=3, maks=6
+
+HASIL AKHIR: 18/18 pemeriksaan lulus -> SEMUA LULUS

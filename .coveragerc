@@ -1,0 +1,13 @@
+[run]
+# Ukur seluruh paket observasi (validasi, referensi, repo, ui).
+# Cakupan CABANG (branch) ikut dihitung, bukan hanya cakupan pernyataan.
+source = observasi
+branch = True
+
+[report]
+show_missing = True
+# Tidak ada "pragma: no cover" dan tidak ada omit: semua baris dihitung apa adanya.
+# Tampilan tanpa ui.py dibuat terpisah lewat perintah (lihat catatan P2e).
+
+[html]
+directory = htmlcov

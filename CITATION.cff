@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Jika memakai kode ini, mohon sitasi artikel dan arsip Zenodo-nya."
+title: "Klasifikasi Tren Perekrutan (Hiring Trend) Berdasarkan Karakteristik Pekerjaan Menggunakan Random Forest: kode dan data"
+type: software
+license: MIT
+authors:
+  - family-names: Murfid
+    given-names: Mohammad Naufal
+    affiliation: "Universitas Logistik dan Bisnis Internasional"
+  - family-names: Ichsani
+    given-names: Muhamad Ridho
+    affiliation: "Universitas Logistik dan Bisnis Internasional"
+  - family-names: Ashidiqi
+    given-names: Muhammad Aris
+    affiliation: "Universitas Logistik dan Bisnis Internasional"
+keywords:
+  - random forest
+  - hiring trend
+  - multiclass classification
+  - MySQL
+  - synthetic data
+  - null result

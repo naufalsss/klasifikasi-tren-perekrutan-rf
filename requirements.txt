@@ -1,0 +1,30 @@
+# requirements.txt - Klasifikasi Tren Perekrutan dengan Random Forest (JATIKOM)
+# Versi diambil dari `python -m pip freeze` lingkungan eksperimen (18 Nov 2026):
+# Windows, Python 3.11.9, MySQL 8.4.3 (Laragon; server, bukan paket pip).
+# Hanya paket yang benar-benar diimpor atau dipakai kode proyek. Daftar lengkap
+# lingkungan (termasuk paket lain di laptop) ada di requirements-lock.txt.
+# Pasang: python -m pip install -r requirements.txt
+
+# --- Analisis dan pemodelan (notebook Tahap 3, skrip Tahap 3B)
+pandas==3.1.0
+numpy==2.4.6
+scikit-learn==1.9.1
+scipy==1.17.1
+matplotlib==3.11.2
+pyarrow==26.0.0          # dipakai pandas 3 untuk tipe string; memengaruhi perilaku pandas
+
+# --- Basis data MySQL (common.py, impor, validasi, modul CRUD)
+SQLAlchemy==2.1.6
+PyMySQL==1.2.3           # driver "mysql+pymysql"
+cryptography==50.0.2     # autentikasi caching_sha2_password MySQL 8
+
+# --- Dashboard dan modul CRUD (app.py, observasi/ui.py)
+streamlit==1.66.1
+
+# --- Pengujian dan code coverage (tests/)
+pytest==9.1.1
+pytest-cov==7.1.0
+coverage==7.17.2
+
+# --- Menjalankan notebook (opsional, untuk Jupyter atau VS Code)
+ipykernel==7.4.0
